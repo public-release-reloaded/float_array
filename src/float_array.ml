@@ -61,7 +61,7 @@ module T = struct
     else (
       let len_a = length a in
       let len_b = length b in
-      let ret = compare len_a len_b in
+      let ret = Int.compare len_a len_b in
       if ret <> 0
       then ret
       else (
